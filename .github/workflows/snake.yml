@@ -25,13 +25,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Trans-Sakura themed Snake SVGs
+      - name: Generate Monochrome & Strawberry-Milk Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-light.svg?palette=github-light&color_snake=%23f472b6&color_dots=%23f1f5f9,%23d8f3fe,%2393ddfc,%23f5a9b8,%23ec4899
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23f5a9b8&color_dots=%231b2035,%231e3a5f,%2338bdf8,%235bcefa,%23f5a9b8
+            dist/github-snake-light.svg?palette=github-light&color_snake=%23e78fa4&color_dots=%23f3f4f7,%23e2e4ec,%23f8d6df,%23f4b6c2,%23181920
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23f4b6c2&color_dots=%23171821,%232b2e3d,%236c7187,%23f4b6c2,%23ffffff
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

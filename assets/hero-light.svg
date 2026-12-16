@@ -1,305 +1,213 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Hojo Hanasaki — Embedded &amp; Firmware Engineer Banner (Light)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Hojo Hanasaki — Monochrome Subcul Embedded Banner (Light)">
   <defs>
-    <!-- Soft anime morning sky gradient -->
-    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EAF7FF"/>
-      <stop offset="48%" stop-color="#FFF5FA"/>
-      <stop offset="100%" stop-color="#F2F8FF"/>
+    <!-- Crisp diagonal diamond lattice pattern (signature Image 4 top/bottom black frame) -->
+    <pattern id="diamondGridL" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#15161D"/>
+      <path d="M11,0 L22,11 L11,22 L0,11 Z" fill="none" stroke="#2B2D3A" stroke-width="1"/>
+    </pattern>
+
+    <!-- Subtle polka/grid background texture -->
+    <pattern id="subtleDotsL" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D5D8E2" opacity="0.55"/>
+    </pattern>
+
+    <!-- Understated pastel whisper micro-ribbon (very subtle IYKYK accent) -->
+    <linearGradient id="whisperLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15161D" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#9BD8F8" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#F4B6C2" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#9BD8F8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#15161D" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Trans Pride pastel ribbon gradient -->
-    <linearGradient id="transRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5BCEFA"/>
-      <stop offset="25%" stop-color="#F5A9B8"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="75%" stop-color="#F5A9B8"/>
-      <stop offset="100%" stop-color="#5BCEFA"/>
+    <linearGradient id="waveSubculL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#181920" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#181920" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#F4B6C2" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="#181920" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#181920" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Subtle outer border gradient -->
-    <linearGradient id="borderLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#F5A9B8" stop-opacity="0.78"/>
-      <stop offset="100%" stop-color="#A5B4FC" stop-opacity="0.68"/>
-    </linearGradient>
-
-    <!-- Title gradient -->
-    <linearGradient id="titleGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2B3A67"/>
-      <stop offset="52%" stop-color="#5856A3"/>
-      <stop offset="100%" stop-color="#C85C8E"/>
-    </linearGradient>
-
-    <!-- Waveform gradient -->
-    <linearGradient id="waveGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#5BCEFA" stop-opacity="0.65"/>
-      <stop offset="52%" stop-color="#F5A9B8" stop-opacity="0.75"/>
-      <stop offset="82%" stop-color="#A5B4FC" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#5BCEFA" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Chip emblem gradient -->
-    <linearGradient id="chipBodyLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#F6F2FF" stop-opacity="0.92"/>
-    </linearGradient>
-
-    <radialGradient id="haloLight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F5A9B8" stop-opacity="0.34"/>
-      <stop offset="58%" stop-color="#5BCEFA" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbBlueLight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#5BCEFA" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="orbPinkLight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F5A9B8" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0"/>
-    </radialGradient>
-
-    <clipPath id="cardClipLight">
-      <rect x="2" y="2" width="896" height="276" rx="22"/>
+    <clipPath id="heroClipL">
+      <rect x="2" y="2" width="896" height="276" rx="20"/>
     </clipPath>
-
-    <clipPath id="flagClipLight">
-      <rect x="0" y="0" width="22" height="14" rx="3"/>
-    </clipPath>
-
-    <!-- Reusable sakura petal -->
-    <g id="petalLight">
-      <path d="M0,-9 C4,-8 7,-3 5,3 C3,7 1,8 0,9 C-1,8 -3,7 -5,3 C-7,-3 -4,-8 0,-9 Z M0,-9 C0.7,-6.5 1,-5 0,-3.5 C-1,-5 -0.7,-6.5 0,-9 Z" fill="#F8B4C6"/>
-    </g>
-
-    <!-- Reusable 4-point anime sparkle -->
-    <path id="starLight" d="M0,-8 Q1,-1 8,0 Q1,1 0,8 Q-1,1 -8,0 Q-1,-1 0,-8 Z"/>
   </defs>
 
   <style>
     .sans { font-family: 'Segoe UI', 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif; }
     .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, 'SFMono-Regular', Consolas, monospace; }
 
-    @keyframes petalDriftA {
-      0%   { transform: translate(0px, -18px) rotate(0deg); opacity: 0; }
-      15%  { opacity: 0.85; }
-      80%  { opacity: 0.78; }
-      100% { transform: translate(-65px, 145px) rotate(135deg); opacity: 0; }
-    }
-    @keyframes petalDriftB {
-      0%   { transform: translate(0px, -20px) rotate(25deg); opacity: 0; }
-      18%  { opacity: 0.82; }
-      82%  { opacity: 0.72; }
-      100% { transform: translate(-80px, 165px) rotate(-110deg); opacity: 0; }
-    }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.28; transform: scale(0.85); }
-      50%      { opacity: 0.95; transform: scale(1.12); }
-    }
-    @keyframes floatSlow {
+    @keyframes floatSoft {
       0%, 100% { transform: translateY(0px); }
-      50%      { transform: translateY(-5px); }
+      50%      { transform: translateY(-4px); }
     }
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 0.65; }
-      50%      { opacity: 1; }
+    @keyframes blinkStar {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50%      { opacity: 1; transform: scale(1.1); }
     }
-    @keyframes waveFlow {
+    @keyframes dashMove {
       0%   { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -120; }
+      100% { stroke-dashoffset: -96; }
     }
-
-    .p1 { animation: petalDriftA 11s ease-in-out infinite; }
-    .p2 { animation: petalDriftB 13.5s ease-in-out 2.5s infinite; }
-    .p3 { animation: petalDriftA 15s ease-in-out 5s infinite; }
-    .p4 { animation: petalDriftB 12s ease-in-out 7.5s infinite; }
-    .p5 { animation: petalDriftA 14s ease-in-out 9.2s infinite; }
-
-    .tw1 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.6s ease-in-out infinite; }
-    .tw2 { transform-box: fill-box; transform-origin: center; animation: twinkle 4.4s ease-in-out 1.2s infinite; }
-    .tw3 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.9s ease-in-out 2.3s infinite; }
-
-    .emblem-float { animation: floatSlow 5.5s ease-in-out infinite; }
-    .heart-pulse  { animation: pulseGlow 2.8s ease-in-out infinite; }
-    .wave-dash    { stroke-dasharray: 8 6; animation: waveFlow 6s linear infinite; }
+    .cat-float { animation: floatSoft 5.2s ease-in-out infinite; }
+    .sp1 { transform-box: fill-box; transform-origin: center; animation: blinkStar 3.8s ease-in-out infinite; }
+    .sp2 { transform-box: fill-box; transform-origin: center; animation: blinkStar 4.6s ease-in-out 1.4s infinite; }
+    .wave-dash { stroke-dasharray: 7 5; animation: dashMove 6s linear infinite; }
   </style>
 
-  <!-- Main rounded canvas -->
-  <g clip-path="url(#cardClipLight)">
-    <rect x="2" y="2" width="896" height="276" rx="22" fill="url(#bgLight)"/>
+  <g clip-path="url(#heroClipL)">
+    <!-- Pure crisp subcul white editorial canvas -->
+    <rect x="2" y="2" width="896" height="276" fill="#FFFFFF"/>
+    <rect x="2" y="26" width="896" height="228" fill="url(#subtleDotsL)"/>
 
-    <!-- Soft dreamy pastel bokeh clouds -->
-    <circle cx="115" cy="45" r="145" fill="url(#orbBlueLight)"/>
-    <circle cx="520" cy="245" r="165" fill="url(#orbPinkLight)"/>
-    <circle cx="775" cy="128" r="155" fill="url(#haloLight)"/>
-    <circle cx="340" cy="25" r="110" fill="url(#orbPinkLight)" opacity="0.55"/>
+    <!-- Signature Image 4 Top & Bottom Black Diamond-Grid Bands -->
+    <rect x="2" y="2"   width="896" height="24" fill="url(#diamondGridL)"/>
+    <rect x="2" y="254" width="896" height="24" fill="url(#diamondGridL)"/>
+    <line x1="2" y1="26"  x2="898" y2="26"  stroke="#15161D" stroke-width="1.8"/>
+    <line x1="2" y1="254" x2="898" y2="254" stroke="#15161D" stroke-width="1.8"/>
 
-    <!-- Top delicate Trans Pride ribbon bar -->
-    <rect x="2" y="2" width="896" height="5" fill="url(#transRibbon)" opacity="0.9"/>
+    <!-- Whisper-thin pastel accent thread tucked along top inner border -->
+    <rect x="2" y="26" width="896" height="2.2" fill="url(#whisperLineL)"/>
 
-    <!-- Subtle anime dot-matrix grid -->
-    <g fill="#7C98C8" opacity="0.16">
-      <circle cx="48" cy="236" r="1.4"/><circle cx="68" cy="236" r="1.4"/><circle cx="88" cy="236" r="1.4"/><circle cx="108" cy="236" r="1.4"/>
-      <circle cx="48" cy="252" r="1.4"/><circle cx="68" cy="252" r="1.4"/><circle cx="88" cy="252" r="1.4"/><circle cx="108" cy="252" r="1.4"/>
+    <!-- Tiny monospace header coordinates inside top black band -->
+    <text x="26" y="17.5" class="mono" font-size="9.5" fill="#B8BCCB" letter-spacing="1.4">SYS.04 // MONOCHROME · STRAWBERRY MILK</text>
+    <text x="874" y="17.5" text-anchor="end" class="mono" font-size="9.5" fill="#F4B6C2" letter-spacing="1.2">HOJO_HANASAKI · ONLINE</text>
+
+    <!-- Soft strawberry-milk geometric accent blocks (editorial minimalism) -->
+    <rect x="598" y="42" width="268" height="196" rx="16" fill="#FDF7F9" stroke="#181920" stroke-width="1.5"/>
+    <!-- Decorative vertical stripe tag (nod to striped subcul socks) -->
+    <g transform="translate(612, 54)" opacity="0.85">
+      <rect x="0"  y="0" width="3" height="18" fill="#181920"/>
+      <rect x="6"  y="0" width="3" height="18" fill="#F4B6C2"/>
+      <rect x="12" y="0" width="3" height="18" fill="#181920"/>
+      <rect x="18" y="0" width="3" height="18" fill="#9BD8F8"/>
+    </g>
+    <!-- Double cross hairpin motif (✕✕) in corner -->
+    <g transform="translate(838, 60)" stroke="#181920" stroke-width="1.8" stroke-linecap="round">
+      <line x1="-5" y1="-5" x2="5" y2="5"/><line x1="5" y1="-5" x2="-5" y2="5"/>
+      <line x1="5"  y1="-5" x2="15" y2="5"/><line x1="15" y1="-5" x2="5" y2="5"/>
     </g>
 
-    <!-- Delicate PCB trace filigree (left top & bottom edge) -->
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.42">
-      <path d="M2,56 L36,56 L52,40 L108,40" stroke="#5BCEFA" stroke-width="1.4"/>
-      <circle cx="108" cy="40" r="3" fill="#EAF7FF" stroke="#5BCEFA" stroke-width="1.4"/>
-      <path d="M2,72 L24,72 L40,88 L74,88" stroke="#F5A9B8" stroke-width="1.2"/>
-      <circle cx="74" cy="88" r="2.5" fill="#FFF5FA" stroke="#F5A9B8" stroke-width="1.2"/>
-
-      <path d="M565,278 L585,258 L645,258 L662,241" stroke="#5BCEFA" stroke-width="1.3"/>
-      <circle cx="662" cy="241" r="2.8" fill="#EAF7FF" stroke="#5BCEFA" stroke-width="1.3"/>
-      <path d="M898,218 L866,218 L848,236 L798,236" stroke="#F5A9B8" stroke-width="1.3"/>
-      <circle cx="798" cy="236" r="2.8" fill="#FFF5FA" stroke="#F5A9B8" stroke-width="1.3"/>
+    <!-- Subtle monochrome PCB traces on left -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.34">
+      <path d="M2,64 L26,64 L40,50 L82,50" stroke="#181920" stroke-width="1.3"/>
+      <circle cx="82" cy="50" r="2.8" fill="#FFFFFF" stroke="#181920" stroke-width="1.3"/>
+      <path d="M2,232 L34,232 L48,218 L96,218" stroke="#181920" stroke-width="1.2"/>
+      <circle cx="96" cy="218" r="2.6" fill="#F4B6C2" stroke="#181920" stroke-width="1.2"/>
     </g>
 
-    <!-- Gentle oscilloscope / sine wave ribbon -->
-    <path d="M 0,248 C 95,222 175,268 275,242 C 375,216 460,264 565,238 C 665,214 755,256 900,234"
-          fill="none" stroke="url(#waveGradLight)" stroke-width="2.2"/>
-    <path d="M 0,256 C 110,235 190,274 295,249 C 395,225 480,270 590,246 C 690,224 780,262 900,244"
-          fill="none" stroke="url(#waveGradLight)" stroke-width="1.2" class="wave-dash" opacity="0.72"/>
+    <!-- Crisp monochrome + strawberry-milk oscilloscope wave -->
+    <path d="M 2,238 C 110,218 195,248 310,232 C 420,216 490,246 594,234"
+          fill="none" stroke="url(#waveSubculL)" stroke-width="1.8"/>
+    <path d="M 2,244 C 125,228 210,252 325,238 C 435,224 505,248 594,240"
+          fill="none" stroke="#181920" stroke-opacity="0.22" stroke-width="1.1" class="wave-dash"/>
 
-    <!-- Floating animated sakura petals -->
-    <g transform="translate(260, 26) scale(0.85)"><g class="p1"><use href="#petalLight"/></g></g>
-    <g transform="translate(495, 18) scale(0.95)"><g class="p2"><use href="#petalLight"/></g></g>
-    <g transform="translate(650, 24) scale(0.75)"><g class="p3"><use href="#petalLight"/></g></g>
-    <g transform="translate(830, 32) scale(0.90)"><g class="p4"><use href="#petalLight"/></g></g>
-    <g transform="translate(385, 36) scale(0.68)"><g class="p5"><use href="#petalLight"/></g></g>
+    <!-- Right-Side Signature Emblem: Jitome Black Cat × Monochrome MCU Chip -->
+    <g transform="translate(732, 144)">
+      <g class="cat-float">
+        <!-- Dashed orbital subcul ring -->
+        <circle cx="0" cy="0" r="70" fill="none" stroke="#181920" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="5 4"/>
 
-    <!-- Twinkling anime stars -->
-    <g transform="translate(555, 58) scale(0.95)"><use href="#starLight" fill="#5BCEFA" class="tw1"/></g>
-    <g transform="translate(612, 92) scale(0.62)"><use href="#starLight" fill="#F5A9B8" class="tw2"/></g>
-    <g transform="translate(845, 74) scale(0.85)"><use href="#starLight" fill="#A5B4FC" class="tw3"/></g>
-    <g transform="translate(628, 206) scale(0.72)"><use href="#starLight" fill="#5BCEFA" class="tw2"/></g>
+        <!-- Tiny floating sparkles -->
+        <path d="M-56,-42 Q-55,-36 -49,-35 Q-55,-34 -56,-28 Q-57,-34 -63,-35 Q-57,-36 -56,-42 Z" fill="#F4B6C2" class="sp1"/>
+        <path d="M58,34 Q59,39 64,40 Q59,41 58,46 Q57,41 52,40 Q57,39 58,34 Z" fill="#181920" class="sp2"/>
+        <!-- Tiny faceted diamond charm (nod to cube earrings) -->
+        <polygon points="56,-44 62,-36 56,-28 50,-36" fill="#FFFFFF" stroke="#181920" stroke-width="1.3"/>
 
-    <!-- Right-Side Signature Emblem: Sakura × Silicon MCU -->
-    <g transform="translate(748, 136)">
-      <g class="emblem-float">
-      <!-- Outer pastel celestial ring -->
-      <circle cx="0" cy="0" r="82" fill="none" stroke="url(#borderLight)" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.85"/>
-      <circle cx="0" cy="0" r="68" fill="#FFFFFF" fill-opacity="0.58" stroke="#F5A9B8" stroke-opacity="0.45" stroke-width="1"/>
-
-      <!-- Decorative orbiting sakura flower (top-right) -->
-      <g transform="translate(56, -46) scale(0.9)">
-        <g fill="#F9B4C6" stroke="#F472B6" stroke-width="0.6">
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(72)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(144)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(216)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(288)"/>
+        <!-- Crisp Monochrome QFP MCU Pins -->
+        <g stroke="#181920" stroke-linecap="round" stroke-width="2.6">
+          <line x1="-22" y1="-44" x2="-22" y2="-54"/><line x1="-8" y1="-44" x2="-8" y2="-54"/>
+          <line x1="8"   y1="-44" x2="8"   y2="-54"/><line x1="22" y1="-44" x2="22" y2="-54"/>
+          <line x1="-22" y1="44"  x2="-22" y2="54"/><line x1="-8" y1="44"  x2="-8" y2="54"/>
+          <line x1="8"   y1="44"  x2="8"   y2="54"/><line x1="22" y1="44"  x2="22" y2="54"/>
+          <line x1="-44" y1="-22" x2="-54" y2="-22"/><line x1="-44" y1="-8" x2="-54" y2="-8"/>
+          <line x1="-44" y1="8"   x2="-54" y2="8"/><line x1="-44" y1="22" x2="-54" y2="22"/>
+          <line x1="44"  y1="-22" x2="54"  y2="-22"/><line x1="44" y1="-8" x2="54" y2="-8"/>
+          <line x1="44"  y1="8"   x2="54"  y2="8"/><line x1="44" y1="22" x2="54" y2="22"/>
         </g>
-        <circle cx="0" cy="0" r="3.4" fill="#FFF7FB" stroke="#F472B6" stroke-width="0.8"/>
-      </g>
 
-      <!-- Small orbiting blossom (bottom-left) -->
-      <g transform="translate(-58, 42) scale(0.68)">
-        <g fill="#9DE3FD" stroke="#38BDF8" stroke-width="0.7">
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(72)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(144)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(216)"/>
-          <ellipse cx="0" cy="-9" rx="4.2" ry="6.8" transform="rotate(288)"/>
+        <!-- MCU Package Frame (Crisp White with Thick Ink Outline) -->
+        <rect x="-42" y="-42" width="84" height="84" rx="14" fill="#FFFFFF" stroke="#181920" stroke-width="2.2"/>
+        <!-- Inner Die Frame -->
+        <rect x="-33" y="-33" width="66" height="66" rx="10" fill="#16171F"/>
+        <!-- Pin-1 Strawberry-Pink Marker -->
+        <circle cx="-25" cy="-25" r="2.6" fill="#F4B6C2"/>
+
+        <!-- Cute Jitome Black Cat Face inside the Chip (inspired by Image 4 T-shirt cat!) -->
+        <g transform="translate(0, 3)">
+          <!-- Cat ears -->
+          <polygon points="-19,-6 -16,-22 -4,-13" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round"/>
+          <polygon points="19,-6 16,-22 4,-13"   fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round"/>
+          <polygon points="-16,-9 -14,-18 -7,-13" fill="#F4B6C2"/>
+          <polygon points="16,-9 14,-18 7,-13"   fill="#F4B6C2"/>
+          <!-- Cat head outline -->
+          <ellipse cx="0" cy="0" rx="20" ry="15" fill="#16171F" stroke="#FFFFFF" stroke-width="1.8"/>
+          <!-- Iconic Jitome half-lidded cool eyes -->
+          <path d="M-13,-2 L-5,-2 A4,4 0 0,1 -13,-2 Z" fill="#FFFFFF"/>
+          <path d="M5,-2 L13,-2 A4,4 0 0,1 5,-2 Z"   fill="#FFFFFF"/>
+          <line x1="-14" y1="-2.2" x2="-4" y2="-2.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="4"   y1="-2.2" x2="14" y2="-2.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- Tiny blush dots -->
+          <ellipse cx="-12" cy="4" rx="2.6" ry="1.4" fill="#F4B6C2" opacity="0.85"/>
+          <ellipse cx="12"  cy="4" rx="2.6" ry="1.4" fill="#F4B6C2" opacity="0.85"/>
+          <!-- Tiny ":3" cat mouth -->
+          <path d="M-3.5,4 Q-1.8,6.5 0,4.5 Q1.8,6.5 3.5,4" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
+          <!-- Whiskers -->
+          <line x1="-24" y1="0" x2="-17" y2="1" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+          <line x1="-24" y1="4" x2="-17" y2="4" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+          <line x1="17"  y1="1" x2="24"  y2="0" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+          <line x1="17"  y1="4" x2="24"  y2="4" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
         </g>
-        <circle cx="0" cy="0" r="3.2" fill="#FFFFFF"/>
-      </g>
 
-      <!-- QFP MCU pins (top, bottom, left, right) -->
-      <g stroke-linecap="round" stroke-width="3">
-        <!-- Top pins -->
-        <line x1="-22" y1="-44" x2="-22" y2="-54" stroke="#5BCEFA"/>
-        <line x1="-8"  y1="-44" x2="-8"  y2="-54" stroke="#F5A9B8"/>
-        <line x1="8"   y1="-44" x2="8"   y2="-54" stroke="#F5A9B8"/>
-        <line x1="22"  y1="-44" x2="22"  y2="-54" stroke="#5BCEFA"/>
-        <!-- Bottom pins -->
-        <line x1="-22" y1="44"  x2="-22" y2="54"  stroke="#5BCEFA"/>
-        <line x1="-8"  y1="44"  x2="-8"  y2="54"  stroke="#F5A9B8"/>
-        <line x1="8"   y1="44"  x2="8"   y2="54"  stroke="#F5A9B8"/>
-        <line x1="22"  y1="44"  x2="22"  y2="54"  stroke="#5BCEFA"/>
-        <!-- Left pins -->
-        <line x1="-44" y1="-22" x2="-54" y2="-22" stroke="#5BCEFA"/>
-        <line x1="-44" y1="-8"  x2="-54" y2="-8"  stroke="#F5A9B8"/>
-        <line x1="-44" y1="8"   x2="-54" y2="8"   stroke="#F5A9B8"/>
-        <line x1="-44" y1="22"  x2="-54" y2="22"  stroke="#5BCEFA"/>
-        <!-- Right pins -->
-        <line x1="44"  y1="-22" x2="54"  y2="-22" stroke="#5BCEFA"/>
-        <line x1="44"  y1="-8"  x2="54"  y2="-8"  stroke="#F5A9B8"/>
-        <line x1="44"  y1="8"   x2="54"  y2="8"   stroke="#F5A9B8"/>
-        <line x1="44"  y1="22"  x2="54"  y2="22"  stroke="#5BCEFA"/>
-      </g>
-
-      <!-- MCU Package body -->
-      <rect x="-42" y="-42" width="84" height="84" rx="14" fill="url(#chipBodyLight)" stroke="url(#borderLight)" stroke-width="2"/>
-      <!-- Inner die frame -->
-      <rect x="-31" y="-31" width="62" height="62" rx="9" fill="#FFF9FC" stroke="#F5A9B8" stroke-opacity="0.5" stroke-width="1"/>
-      <!-- Pin-1 dot -->
-      <circle cx="-23" cy="-23" r="2.6" fill="#5BCEFA"/>
-
-      <!-- Stylized sakura heart core inside silicon die -->
-      <g class="heart-pulse" transform="translate(0, 2)">
-        <path d="M0,12 C-15,2 -18,-10 -9,-15 C-3,-18 0,-11 0,-11 C0,-11 3,-18 9,-15 C18,-10 15,2 0,12 Z"
-              fill="url(#transRibbon)" stroke="#F472B6" stroke-width="1.2"/>
-        <!-- Tiny white sparkle -->
-        <circle cx="-6" cy="-7" r="1.8" fill="#FFFFFF" opacity="0.9"/>
-      </g>
-
-      <!-- Die label -->
-      <text x="0" y="25" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#64748B" letter-spacing="1.2">MCU·花咲</text>
+        <!-- Tiny subcul stamp -->
+        <text x="0" y="29" text-anchor="middle" class="mono" font-size="7.5" font-weight="700" fill="#B8BCCB" letter-spacing="1.2">MCU·KURO</text>
       </g>
     </g>
 
     <!-- Left Content Block -->
-    <g transform="translate(52, 48)">
-      <!-- Top Pronouns & Trans Flag Pill -->
-      <rect x="0" y="0" width="276" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="url(#borderLight)" stroke-width="1.2"/>
-      <!-- Vector Trans Pride Flag (crisp on every OS) -->
-      <g transform="translate(11, 7)">
-        <g clip-path="url(#flagClipLight)">
-          <rect x="0" y="0"    width="22" height="2.8" fill="#5BCEFA"/>
-          <rect x="0" y="2.8"  width="22" height="2.8" fill="#F5A9B8"/>
-          <rect x="0" y="5.6"  width="22" height="2.8" fill="#FFFFFF"/>
-          <rect x="0" y="8.4"  width="22" height="2.8" fill="#F5A9B8"/>
-          <rect x="0" y="11.2" width="22" height="2.8" fill="#5BCEFA"/>
-        </g>
-        <rect x="0" y="0" width="22" height="14" rx="3" fill="none" stroke="#CBD5E1" stroke-width="0.6"/>
-      </g>
-      <text x="42" y="18.5" class="mono" font-size="11.5" font-weight="600" fill="#475569" letter-spacing="0.4">SHE / HER · 花咲 · EMBEDDED</text>
+    <g transform="translate(52, 52)">
+      <!-- Subtle Minimalist Identity Pill (low-key she/her + tiny pastel dots) -->
+      <rect x="0" y="0" width="238" height="26" rx="13" fill="#15161D"/>
+      <circle cx="15" cy="13" r="3.2" fill="#9BD8F8"/>
+      <circle cx="25" cy="13" r="3.2" fill="#F4B6C2"/>
+      <circle cx="35" cy="13" r="3.2" fill="#FFFFFF"/>
+      <text x="48" y="17" class="mono" font-size="11" font-weight="600" fill="#F8FAFC" letter-spacing="0.6">she / her · EMBEDDED</text>
 
-      <!-- Display Name -->
-      <text x="0" y="80" class="sans" font-size="44" font-weight="800" fill="url(#titleGradLight)" letter-spacing="-0.5">Hojo Hanasaki</text>
+      <!-- Stark Ink Display Name -->
+      <text x="0" y="76" class="sans" font-size="44" font-weight="800" fill="#15161D" letter-spacing="-0.6">Hojo Hanasaki</text>
+      <!-- Tiny decorative strawberry-milk underline accent -->
+      <rect x="2" y="92" width="96" height="3.5" rx="1.8" fill="#F4B6C2"/>
+      <rect x="104" y="92" width="24" height="3.5" rx="1.8" fill="#15161D"/>
 
-      <!-- Handle pill next to subtitle -->
-      <text x="2" y="109" class="mono" font-size="13.5" font-weight="600" fill="#7C85A6">@HojoHanasaki  ·  Embedded Systems &amp; MCU Firmware</text>
+      <!-- Handle & Role -->
+      <text x="2" y="117" class="mono" font-size="13" font-weight="600" fill="#525666">@HojoHanasaki  ·  Embedded Systems &amp; MCU Firmware</text>
 
-      <!-- Poetic Bilingual Tagline -->
-      <text x="2" y="138" class="sans" font-size="15.5" font-weight="500" fill="#4B5563">
-        Silicon, Pixels &amp; Sakura — 用细腻的代码点亮每一颗芯片与屏幕
+      <!-- Bilingual Tagline -->
+      <text x="2" y="140" class="sans" font-size="15" font-weight="500" fill="#2A2D38">
+        Monochrome Ink, Silicon &amp; Pixels — 冷静优雅的底层代码与屏显美学
       </text>
 
-      <!-- 3 Crisp Pastel Focus Chips -->
+      <!-- 3 Crisp Subcul Monochrome + Strawberry-Milk Chips -->
       <g transform="translate(0, 158)">
-        <!-- Chip 1: Sky Blue -->
-        <rect x="0" y="0" width="176" height="28" rx="14" fill="#E0F5FE" stroke="#5BCEFA" stroke-width="1"/>
-        <circle cx="14" cy="14" r="3.5" fill="#38BDF8"/>
-        <text x="25" y="18" class="mono" font-size="11" font-weight="600" fill="#0369A1">STM32 · ESP32 · 8051</text>
+        <rect x="0" y="0" width="174" height="28" rx="14" fill="#FFFFFF" stroke="#15161D" stroke-width="1.4"/>
+        <circle cx="14" cy="14" r="3.2" fill="#15161D"/>
+        <text x="25" y="18" class="mono" font-size="11" font-weight="700" fill="#15161D">STM32 · ESP32 · 8051</text>
 
-        <!-- Chip 2: Sakura Pink -->
-        <rect x="188" y="0" width="168" height="28" rx="14" fill="#FCE7F3" stroke="#F5A9B8" stroke-width="1"/>
-        <circle cx="202" cy="14" r="3.5" fill="#F472B6"/>
-        <text x="213" y="18" class="mono" font-size="11" font-weight="600" fill="#9D174D">Display GUI &amp; RTOS</text>
+        <rect x="184" y="0" width="166" height="28" rx="14" fill="#FDF2F5" stroke="#15161D" stroke-width="1.4"/>
+        <circle cx="198" cy="14" r="3.2" fill="#F4B6C2" stroke="#15161D" stroke-width="0.8"/>
+        <text x="209" y="18" class="mono" font-size="11" font-weight="700" fill="#15161D">Display GUI &amp; RTOS</text>
 
-        <!-- Chip 3: Soft Lavender -->
-        <rect x="368" y="0" width="154" height="28" rx="14" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
-        <circle cx="382" cy="14" r="3.5" fill="#8B5CF6"/>
-        <text x="393" y="18" class="mono" font-size="11" font-weight="600" fill="#5B21B6">Bootloader &amp; OTA</text>
+        <rect x="360" y="0" width="152" height="28" rx="14" fill="#F4F6FA" stroke="#15161D" stroke-width="1.4"/>
+        <circle cx="374" cy="14" r="3.2" fill="#9BD8F8" stroke="#15161D" stroke-width="0.8"/>
+        <text x="385" y="18" class="mono" font-size="11" font-weight="700" fill="#15161D">Bootloader &amp; OTA</text>
       </g>
     </g>
+
+    <!-- Bottom Black Band Micro Label -->
+    <text x="26" y="269.5" class="mono" font-size="9" fill="#9A9EB0" letter-spacing="1.2">C11 · RTOS · DISPLAY · OTA</text>
+    <text x="874" y="269.5" text-anchor="end" class="mono" font-size="9" fill="#9A9EB0" letter-spacing="1.2">✦ SUBCUL EDITION ✦</text>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="2" y="2" width="896" height="276" rx="22" fill="none" stroke="url(#borderLight)" stroke-width="1.6"/>
+  <!-- Crisp Manga-Ink Outer Frame -->
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="none" stroke="#15161D" stroke-width="2"/>
 </svg>
