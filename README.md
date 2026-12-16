@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Hojo Hanasaki — Monochrome Ink, Silicon & Pixels" src="./assets/hero-light.svg" width="100%">
+  <img alt="北条 花咲 — Monochrome Ink, Silicon & Pixels" src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <br/><br/>
