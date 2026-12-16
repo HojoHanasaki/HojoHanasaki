@@ -1,0 +1,5 @@
+# Local preview & editor scratch files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

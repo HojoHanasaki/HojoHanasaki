@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-label="Hojo Hanasaki Profile &amp; Focus Card (Light)">
+  <defs>
+    <linearGradient id="pcBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FCFF"/>
+      <stop offset="55%" stop-color="#FFF9FC"/>
+      <stop offset="100%" stop-color="#F7F7FF"/>
+    </linearGradient>
+
+    <linearGradient id="pcBorderL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#F5A9B8" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <linearGradient id="barBlueL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BCEFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="barPinkL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5A9B8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+
+    <linearGradient id="barBlendL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BCEFA"/>
+      <stop offset="55%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#F5A9B8"/>
+    </linearGradient>
+
+    <linearGradient id="barTransL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5BCEFA"/>
+      <stop offset="48%" stop-color="#F5A9B8"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <clipPath id="pcFlagClipL">
+      <rect x="0" y="0" width="18" height="11" rx="2.5"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, 'SFMono-Regular', Consolas, monospace; }
+
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    .online-dot { animation: blinkDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Left Card: Character Sheet / About Me -->
+  <g>
+    <rect x="2" y="2" width="538" height="232" rx="18" fill="url(#pcBgL)" stroke="url(#pcBorderL)" stroke-width="1.4"/>
+
+    <!-- Window titlebar -->
+    <path d="M2,20 C2,10 10,2 20,2 L522,2 C532,2 540,10 540,20 L540,38 L2,38 Z" fill="#FFFFFF" fill-opacity="0.72"/>
+    <line x1="2" y1="38" x2="540" y2="38" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Trans-colored macOS dots -->
+    <circle cx="22" cy="20" r="5" fill="#5BCEFA"/>
+    <circle cx="38" cy="20" r="5" fill="#F5A9B8"/>
+    <circle cx="54" cy="20" r="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <text x="74" y="24" class="mono" font-size="11.5" font-weight="600" fill="#64748B">profile.h  //  个人档案</text>
+    <text x="520" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">UTF-8 · C11</text>
+
+    <!-- Info rows -->
+    <g transform="translate(24, 64)">
+      <!-- Row 1: Pronouns -->
+      <rect x="0" y="-12" width="76" height="20" rx="10" fill="#E0F5FE"/>
+      <text x="38" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369A1">PRONOUNS</text>
+      <text x="90" y="2" class="sans" font-size="13" font-weight="600" fill="#334155">She / Her</text>
+      <!-- Mini vector trans flag -->
+      <g transform="translate(158, -8)">
+        <g clip-path="url(#pcFlagClipL)">
+          <rect x="0" y="0"   width="18" height="2.2" fill="#5BCEFA"/>
+          <rect x="0" y="2.2" width="18" height="2.2" fill="#F5A9B8"/>
+          <rect x="0" y="4.4" width="18" height="2.2" fill="#FFFFFF"/>
+          <rect x="0" y="6.6" width="18" height="2.2" fill="#F5A9B8"/>
+          <rect x="0" y="8.8" width="18" height="2.2" fill="#5BCEFA"/>
+        </g>
+        <rect x="0" y="0" width="18" height="11" rx="2.5" fill="none" stroke="#CBD5E1" stroke-width="0.6"/>
+      </g>
+      <text x="184" y="2" class="sans" font-size="13" fill="#64748B">· Trans Girl in Embedded Tech</text>
+
+      <!-- Row 2: Role -->
+      <g transform="translate(0, 32)">
+        <rect x="0" y="-12" width="76" height="20" rx="10" fill="#FCE7F3"/>
+        <text x="38" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9D174D">ROLE</text>
+        <text x="90" y="2" class="sans" font-size="13" fill="#334155">嵌入式软件 / MCU 固件开发者 · 底层架构爱好者</text>
+      </g>
+
+      <!-- Row 3: Platforms -->
+      <g transform="translate(0, 64)">
+        <rect x="0" y="-12" width="76" height="20" rx="10" fill="#EDE9FE"/>
+        <text x="38" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#5B21B6">SILICON</text>
+        <text x="90" y="2" class="sans" font-size="13" fill="#334155">STM32 · ESP32 · 8051 · C / C++ · RTOS · Display GUI</text>
+      </g>
+
+      <!-- Row 4: Aesthetics -->
+      <g transform="translate(0, 96)">
+        <rect x="0" y="-12" width="76" height="20" rx="10" fill="#E0F5FE"/>
+        <text x="38" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0369A1">AESTHETIC</text>
+        <text x="90" y="2" class="sans" font-size="13" fill="#334155">二次元日系美学 · 温柔的硬核技术 · 偏爱干净可移植代码</text>
+      </g>
+
+      <!-- Row 5: Quest -->
+      <g transform="translate(0, 128)">
+        <rect x="0" y="-12" width="76" height="20" rx="10" fill="#FCE7F3"/>
+        <text x="38" y="2" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#9D174D">BUILDING</text>
+        <text x="90" y="2" class="sans" font-size="13" fill="#334155">高帧率低内存屏显渲染、可靠 Bootloader/OTA 与开源教程</text>
+      </g>
+    </g>
+
+    <!-- Bottom gentle note -->
+    <line x1="20" y1="206" x2="520" y2="206" stroke="#E2E8F0" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <circle cx="28" cy="220" r="3.5" fill="#5BCEFA" class="online-dot"/>
+    <text x="40" y="224" class="mono" font-size="11" fill="#64748B">status: online · writing gentle, deterministic embedded C11</text>
+  </g>
+
+  <!-- Right Card: Focus Spectrum -->
+  <g transform="translate(556, 0)">
+    <rect x="0" y="2" width="342" height="232" rx="18" fill="url(#pcBgL)" stroke="url(#pcBorderL)" stroke-width="1.4"/>
+
+    <!-- Header -->
+    <path d="M0,20 C0,10 8,2 18,2 L324,2 C334,2 342,10 342,20 L342,38 L0,38 Z" fill="#FFFFFF" fill-opacity="0.72"/>
+    <line x1="0" y1="38" x2="342" y2="38" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="18" y="24" class="mono" font-size="11.5" font-weight="700" fill="#475569">SIGNAL SPECTRUM // 关注频谱</text>
+
+    <!-- 4 Focus Meters -->
+    <g transform="translate(20, 62)">
+      <!-- Meter 1 -->
+      <text x="0" y="0" class="sans" font-size="12.5" font-weight="600" fill="#334155">MCU Firmware &amp; C / C++</text>
+      <text x="302" y="0" text-anchor="end" class="mono" font-size="11" fill="#0284C7">STM32 · ESP32 · 8051</text>
+      <rect x="0" y="9" width="302" height="8" rx="4" fill="#E2E8F0"/>
+      <rect x="0" y="9" width="280" height="8" rx="4" fill="url(#barBlueL)"/>
+
+      <!-- Meter 2 -->
+      <g transform="translate(0, 42)">
+        <text x="0" y="0" class="sans" font-size="12.5" font-weight="600" fill="#334155">Display &amp; Pixel GUI</text>
+        <text x="302" y="0" text-anchor="end" class="mono" font-size="11" fill="#BE185D">LTDC · TouchGFX · LVGL</text>
+        <rect x="0" y="9" width="302" height="8" rx="4" fill="#E2E8F0"/>
+        <rect x="0" y="9" width="262" height="8" rx="4" fill="url(#barPinkL)"/>
+      </g>
+
+      <!-- Meter 3 -->
+      <g transform="translate(0, 84)">
+        <text x="0" y="0" class="sans" font-size="12.5" font-weight="600" fill="#334155">Bootloader &amp; OTA Pipeline</text>
+        <text x="302" y="0" text-anchor="end" class="mono" font-size="11" fill="#6D28D9">IAP · Wi-Fi · CRC</text>
+        <rect x="0" y="9" width="302" height="8" rx="4" fill="#E2E8F0"/>
+        <rect x="0" y="9" width="246" height="8" rx="4" fill="url(#barBlendL)"/>
+      </g>
+
+      <!-- Meter 4 -->
+      <g transform="translate(0, 126)">
+        <text x="0" y="0" class="sans" font-size="12.5" font-weight="600" fill="#334155">Board Bring-up &amp; Tooling</text>
+        <text x="302" y="0" text-anchor="end" class="mono" font-size="11" fill="#475569">DMA · CMake · Python</text>
+        <rect x="0" y="9" width="302" height="8" rx="4" fill="#E2E8F0"/>
+        <rect x="0" y="9" width="234" height="8" rx="4" fill="url(#barTransL)"/>
+      </g>
+    </g>
+
+    <!-- Cute sakura footer mark -->
+    <text x="171" y="223" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">✦ clean abstractions · zero-leak docs ✦</text>
+  </g>
+</svg>
